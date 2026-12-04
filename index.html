@@ -1,0 +1,1343 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KisanRit - Smart Farming</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">🌱 Kisan<span>Rit</span></a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#crops">Crop</a></li>
+            <li><a href="#fertilizers">Fertilizer</a></li>
+            <li><a href="#pesticides">Pesticides</a></li>
+            <li><a href="#weather">Weather</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#season">Seasons</a></li>
+            <li><a href="#crop-explorer">Explore Crops</a></li>
+            <li><a href="#india-map">India Map</a></li>
+            <li><a href="#marketplace">Marketplace</a></li>
+        </ul>
+<button id="themeToggle" class="theme-toggle" type="button">
+    🌙 Dark Mode
+</button>
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tagline">WELCOME TO KISANRIT</p>
+
+        <h1>
+            Crop Information, Fertilizer
+            Recommendations & Pesticide Guide
+        </h1>
+
+        <p>
+            Smart agricultural solutions for modern farmers.
+            Get crop information, fertilizer knowledge and
+            farming guidance at one place.
+        </p>
+
+        <a href="#services" class="btn">Explore More →</a>
+    </div>
+    
+<!-- ANIMATED FARMING ORBIT -->
+
+<div class="orbit-system">
+
+    <div class="orbit-ring ring-one"></div>
+    <div class="orbit-ring ring-two"></div>
+
+    <div class="orbit-center">
+        <div class="earth-icon">🌍</div>
+        <h3>KisanRit</h3>
+        <p>SMART FARMING</p>
+    </div>
+
+    <div class="orbit-icon icon-one">🌾</div>
+    <div class="orbit-icon icon-two">🚜</div>
+    <div class="orbit-icon icon-three">🌱</div>
+    <div class="orbit-icon icon-four">💧</div>
+
+</div>
+
+</section>
+
+<!-- MOVING TEXT BAR -->
+
+<div class="moving-bar">
+    <div class="moving-content">
+        <span>🌱 Smart Farming</span>
+        <span>🌾 Better Crop Production</span>
+        <span>🚜 Modern Agriculture</span>
+        <span>💧 Save Water, Save Future</span>
+        <span>🌿 Healthy Soil, Healthy Crops</span>
+
+        <span>🌱 Smart Farming</span>
+        <span>🌾 Better Crop Production</span>
+        <span>🚜 Modern Agriculture</span>
+        <span>💧 Save Water, Save Future</span>
+        <span>🌿 Healthy Soil, Healthy Crops</span>
+    </div>
+</div>
+
+
+<section class="section" id="services">
+    <div class="section-title">
+        <h2>🌱 Our Services</h2>
+        <p>We provide useful agricultural information for farmers.</p>
+    </div>
+
+    <div class="card-container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef">
+            <div class="card-content">
+                <h3>🌾 Crop Information</h3>
+                <p>Get information about different crops, growing seasons and farming methods.</p>
+                <a href="#crops" class="small-btn">Read More</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1586771107445-d3ca888129ff">
+            <div class="card-content">
+                <h3>🌱 Fertilizer Recommendations</h3>
+                <p>Learn about soil nutrients and different types of fertilizers.</p>
+                <a href="#fertilizers" class="small-btn">Read More</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399">
+            <div class="card-content">
+                <h3>🛡️ Pesticide Recommendations</h3>
+                <p>Learn about crop protection and responsible pest management.</p>
+                <a href="#pesticides" class="small-btn">Read More</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="section light-bg" id="crops">
+    <div class="section-title">
+        <h2>🌾 Popular Crops</h2>
+        <p>Explore information about popular agricultural crops.</p>
+    </div>
+
+    <div class="card-container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b">
+            <div class="card-content">
+                <h3>Wheat (गेहूं)</h3>
+                <p>Wheat is an important cereal crop used to produce flour and other food products.</p>
+                <a href="#" class="small-btn" onclick="showInfo('Wheat','Wheat is a major Rabi cereal crop. Its growth depends on suitable soil, climate and water availability.'); return false;">View Details</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076">
+            <div class="card-content">
+                <h3>Maize (मक्का)</h3>
+                <p>Maize is used for food, animal feed and various industrial products.</p>
+                <a href="#" class="small-btn" onclick="showInfo('Maize','Maize is an important cereal crop. It is grown in different seasons depending on the region.'); return false;">View Details</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6">
+            <div class="card-content">
+                <h3>Rice (धान)</h3>
+                <p>Rice is one of the most important staple food crops in India.</p>
+                <a href="#" class="small-btn" onclick="showInfo('Rice','Rice is a major food crop. Its cultivation requires suitable soil, climate and water management.'); return false;">View Details</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="section" id="fertilizers">
+    <div class="section-title">
+        <h2>🌱 Popular Fertilizers</h2>
+        <p>Learn about different fertilizers and plant nutrients.</p>
+    </div>
+
+    <div class="card-container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1589923188900-85dae523342b">
+            <div class="card-content">
+                <h3>Urea</h3>
+                <p>A nitrogen fertilizer that supports healthy plant growth.</p>
+                <a href="#" class="small-btn" onclick="showInfo('Urea','Urea is a nitrogen fertilizer. Its use should be based on soil testing and local agricultural recommendations.'); return false;">View Details</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1615811361523-6bd03d7748e7">
+            <div class="card-content">
+                <h3>NPK Fertilizer</h3>
+                <p>Provides three important nutrients: Nitrogen, Phosphorus and Potassium.</p>
+                <a href="#" class="small-btn" onclick="showInfo('NPK Fertilizer','NPK fertilizers provide nitrogen, phosphorus and potassium. The suitable formulation depends on crop and soil needs.'); return false;">View Details</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1586771107445-d3ca888129ff">
+            <div class="card-content">
+                <h3>Organic Manure</h3>
+                <p>Organic material that helps improve soil structure and fertility.</p>
+                <a href="#" class="small-btn" onclick="showInfo('Organic Manure','Organic manure adds organic matter to soil and supports soil health.'); return false;">View Details</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="section light-bg" id="pesticides">
+    <div class="section-title">
+        <h2>🛡️ Popular Pesticides</h2>
+        <p>Understand crop protection and pest management.</p>
+    </div>
+
+    <div class="card-container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1560493676-04071c5f467b">
+            <div class="card-content">
+                <h3>Insecticides</h3>
+                <p>Products designed to manage harmful insect pests in crops.</p>
+                <a href="#" class="small-btn" onclick="showInfo('Insecticides','Use only locally approved products after correctly identifying the pest. Follow the label and expert advice.'); return false;">View Details</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1499529112087-3cb3b73cec95">
+            <div class="card-content">
+                <h3>Fungicides</h3>
+                <p>Products used to manage fungal diseases in agricultural crops.</p>
+                <a href="#" class="small-btn" onclick="showInfo('Fungicides','Fungicides are used for certain fungal diseases. Correct diagnosis and label guidance are important.'); return false;">View Details</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef">
+            <div class="card-content">
+                <h3>Herbicides</h3>
+                <p>Products used to manage unwanted weeds in agricultural fields.</p>
+                <a href="#" class="small-btn" onclick="showInfo('Herbicides','Herbicides manage unwanted weeds. Product selection depends on crop, weed and local approval.'); return false;">View Details</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- SMART FARMER DASHBOARD -->
+
+<section class="dashboard-section" id="dashboard">
+
+    <div class="dashboard-heading">
+        <span>SMART AGRICULTURE TECHNOLOGY</span>
+        <h2>Farmer's Smart Dashboard</h2>
+        <p>Monitor your farming activities with smart insights.</p>
+    </div>
+
+    <div class="dashboard">
+
+        <!-- DASHBOARD HEADER -->
+
+        <div class="dash-top">
+            <div>
+                <h2>🌱 KisanRit Dashboard</h2>
+                <p>Your Farming Overview</p>
+            </div>
+
+            <div class="live-status">
+                <span class="live-dot"></span>
+                Live Dashboard
+            </div>
+        </div>
+
+        <!-- STATISTICS -->
+
+        <div class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-icon">🌾</div>
+                <p>Total Crops</p>
+                <h2 class="counter" data-target="12">0</h2>
+                <small>Crop varieties</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">🚜</div>
+                <p>Farm Area</p>
+                <h2><span class="counter" data-target="25">0</span> Acres</h2>
+                <small>Sample farm data</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">💧</div>
+                <p>Soil Moisture</p>
+                <h2><span class="counter" data-target="68">0</span>%</h2>
+                <small>Demo reading</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">🌱</div>
+                <p>Crop Health</p>
+                <h2><span class="counter" data-target="92">0</span>%</h2>
+                <small>Sample score</small>
+            </div>
+
+        </div>
+
+        <!-- DASHBOARD MAIN CONTENT -->
+
+        <div class="dashboard-main">
+
+            <!-- WEATHER CARD -->
+
+            <div class="dash-card weather-card">
+
+                <h3>☀️ Weather Overview</h3>
+
+                <div class="weather-info">
+                    <div>
+                        <h1>28°C</h1>
+                        <p>Sunny Weather</p>
+                    </div>
+
+                    <div class="weather-icon">☀️</div>
+                </div>
+
+                <div class="weather-details">
+                    <div>
+                        <span>💧</span>
+                        <p>Humidity</p>
+                        <h4>65%</h4>
+                    </div>
+
+                    <div>
+                        <span>💨</span>
+                        <p>Wind Speed</p>
+                        <h4>12 km/h</h4>
+                    </div>
+                </div>
+
+                <small class="demo-label">
+                    Illustrative weather data
+                </small>
+
+            </div>
+
+            <!-- SOIL CARD -->
+
+            <div class="dash-card soil-card">
+
+                <h3>🌿 Soil Health</h3>
+
+                <div class="soil-circle">
+                    <div class="soil-inner">
+                        <h2>75%</h2>
+                        <p>Soil Health</p>
+                    </div>
+                </div>
+
+                <p class="soil-text">
+                    Sample soil health indicator
+                </p>
+
+                <div class="soil-progress">
+                    <div class="progress-info">
+                        <span>Nitrogen</span>
+                        <b>70%</b>
+                    </div>
+                    <div class="progress-bg">
+                        <div class="progress-fill nitrogen"></div>
+                    </div>
+                </div>
+
+                <div class="soil-progress">
+                    <div class="progress-info">
+                        <span>Phosphorus</span>
+                        <b>60%</b>
+                    </div>
+                    <div class="progress-bg">
+                        <div class="progress-fill phosphorus"></div>
+                    </div>
+                </div>
+
+                <div class="soil-progress">
+                    <div class="progress-info">
+                        <span>Potassium</span>
+                        <b>85%</b>
+                    </div>
+                    <div class="progress-bg">
+                        <div class="progress-fill potassium"></div>
+                    </div>
+                </div>
+
+                <small class="demo-label">
+                    Sample values, not laboratory measurements
+                </small>
+
+            </div>
+
+        </div>
+
+        <!-- CROP GROWTH -->
+
+        <div class="dash-card growth-card">
+
+            <h3>🌾 Crop Growth Progress</h3>
+
+            <div class="growth-item">
+                <div class="growth-info">
+                    <span>Wheat</span>
+                    <b>85%</b>
+                </div>
+                <div class="progress-bg">
+                    <div class="progress-fill growth-one"></div>
+                </div>
+            </div>
+
+            <div class="growth-item">
+                <div class="growth-info">
+                    <span>Rice</span>
+                    <b>65%</b>
+                </div>
+                <div class="progress-bg">
+                    <div class="progress-fill growth-two"></div>
+                </div>
+            </div>
+
+            <div class="growth-item">
+                <div class="growth-info">
+                    <span>Maize</span>
+                    <b>75%</b>
+                </div>
+                <div class="progress-bg">
+                    <div class="progress-fill growth-three"></div>
+                </div>
+            </div>
+
+            <p class="demo-label">
+                Illustrative crop progress data
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SEASONAL FARMING PLANNER -->
+
+<section class="season-section" id="season">
+
+    <div class="season-heading">
+        <span>SMART AGRICULTURE PLANNER</span>
+        <h2>Explore Farming <b>Seasons</b></h2>
+        <p>Choose your season and explore suitable crops for cultivation.</p>
+    </div>
+
+    <div class="season-box">
+
+        <div class="season-left">
+            <h2>🌱 Plan Your Farming</h2>
+            <p>Select a season to explore crop information.</p>
+
+            <div class="season-tabs">
+                <button class="season-btn active" data-season="kharif">
+                    🌧️ Kharif
+                </button>
+
+                <button class="season-btn" data-season="rabi">
+                    ❄️ Rabi
+                </button>
+
+                <button class="season-btn" data-season="zaid">
+                    ☀️ Zaid
+                </button>
+            </div>
+
+            <div class="season-description" id="seasonDescription">
+                <h3>Kharif Season</h3>
+                <p>Generally associated with the monsoon season in India.</p>
+            </div>
+        </div>
+
+        <div class="season-right">
+
+            <div class="season-crop" id="seasonCrops">
+
+                <div class="mini-crop">
+                    <span>🌾</span>
+                    <h3>Rice</h3>
+                    <p>Major Kharif Crop</p>
+                </div>
+
+                <div class="mini-crop">
+                    <span>🌽</span>
+                    <h3>Maize</h3>
+                    <p>Major Kharif Crop</p>
+                </div>
+
+                <div class="mini-crop">
+                    <span>🥜</span>
+                    <h3>Groundnut</h3>
+                    <p>Major Kharif Crop</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- INTERACTIVE CROP EXPLORER -->
+
+<section class="crop-explorer" id="crop-explorer">
+
+    <div class="explorer-heading">
+        <span>DISCOVER YOUR CROPS</span>
+        <h2>Explore <b>Popular Crops</b></h2>
+        <p>Find useful information about different crops and their growing seasons.</p>
+    </div>
+
+    <!-- SEARCH BAR -->
+
+    <div class="crop-search-box">
+        <span>🔍</span>
+        <input type="text" id="cropSearch"
+        placeholder="Search crops like Wheat, Rice, Maize...">
+    </div>
+
+    <!-- FILTER BUTTONS -->
+
+    <div class="crop-filters">
+
+        <button class="filter-btn active" data-filter="all">All Crops</button>
+        <button class="filter-btn" data-filter="kharif">Kharif</button>
+        <button class="filter-btn" data-filter="rabi">Rabi</button>
+        <button class="filter-btn" data-filter="zaid">Zaid</button>
+
+    </div>
+
+    <!-- CROP CARDS -->
+
+    <div class="explorer-grid" id="explorerGrid">
+
+        <div class="explorer-card" data-season="kharif" data-name="rice">
+            <div class="explorer-icon">🌾</div>
+            <span class="crop-tag">KHARIF</span>
+            <h3>Rice</h3>
+            <p>An important food crop that generally requires sufficient water.</p>
+            <button class="details-btn"
+            data-title="Rice"
+            data-description="Rice is a major cereal crop. It is generally cultivated during the Kharif season in many parts of India. Its requirements depend on the variety, soil and local climate.">
+                View Details →
+            </button>
+        </div>
+
+        <div class="explorer-card" data-season="rabi" data-name="wheat">
+            <div class="explorer-icon">🌿</div>
+            <span class="crop-tag">RABI</span>
+            <h3>Wheat</h3>
+            <p>A major winter cereal crop grown in many parts of India.</p>
+            <button class="details-btn"
+            data-title="Wheat"
+            data-description="Wheat is an important Rabi crop. It is generally sown in winter and harvested in spring. Proper irrigation and soil management are important.">
+                View Details →
+            </button>
+        </div>
+
+        <div class="explorer-card" data-season="kharif" data-name="maize">
+            <div class="explorer-icon">🌽</div>
+            <span class="crop-tag">KHARIF</span>
+            <h3>Maize</h3>
+            <p>A versatile crop used for food, feed and industrial purposes.</p>
+            <button class="details-btn"
+            data-title="Maize"
+            data-description="Maize is grown in different seasons depending on the region. It is used as food, animal feed and for various industrial products.">
+                View Details →
+            </button>
+        </div>
+
+        <div class="explorer-card" data-season="rabi" data-name="mustard">
+            <div class="explorer-icon">🌼</div>
+            <span class="crop-tag">RABI</span>
+            <h3>Mustard</h3>
+            <p>An important oilseed crop cultivated during cooler months.</p>
+            <button class="details-btn"
+            data-title="Mustard"
+            data-description="Mustard is an important Rabi oilseed crop. Its seeds are used to produce edible oil.">
+                View Details →
+            </button>
+        </div>
+
+        <div class="explorer-card" data-season="zaid" data-name="watermelon">
+            <div class="explorer-icon">🍉</div>
+            <span class="crop-tag">ZAID</span>
+            <h3>Watermelon</h3>
+            <p>A popular summer fruit crop that needs suitable irrigation.</p>
+            <button class="details-btn"
+            data-title="Watermelon"
+            data-description="Watermelon is commonly cultivated during the Zaid season. It grows well in warm conditions with suitable irrigation and soil drainage.">
+                View Details →
+            </button>
+        </div>
+
+        <div class="explorer-card" data-season="kharif" data-name="soybean">
+            <div class="explorer-icon">🫘</div>
+            <span class="crop-tag">KHARIF</span>
+            <h3>Soybean</h3>
+            <p>An important oilseed and protein-rich legume crop.</p>
+            <button class="details-btn"
+            data-title="Soybean"
+            data-description="Soybean is an important Kharif crop. It is valued for its protein and oil content.">
+                View Details →
+            </button>
+        </div>
+
+    </div>
+
+    <div id="noCropFound">
+        <span>🌱</span>
+        <h3>No Crop Found!</h3>
+        <p>Try searching with another crop name.</p>
+    </div>
+
+</section>
+
+
+<!-- CROP DETAILS POPUP -->
+
+<div class="crop-modal" id="cropModal">
+
+    <div class="crop-modal-content">
+
+        <button class="modal-close" id="closeCropModal">×</button>
+
+        <div class="modal-leaf">🌱</div>
+
+        <h2 id="modalCropTitle">Crop Name</h2>
+
+        <p id="modalCropDescription">
+            Crop information will appear here.
+        </p>
+
+        <button class="modal-done" id="modalDone">
+            Got It
+        </button>
+
+    </div>
+
+</div>
+
+<!-- INDIA FARMING MAP -->
+
+<section class="india-farming" id="india-map">
+
+    <div class="india-heading">
+        <span>AGRICULTURE OF INDIA</span>
+        <h2>Explore India's <b>Farming Map</b></h2>
+        <p>Select a state to discover its major agricultural crops.</p>
+    </div>
+
+    <div class="india-map-container">
+
+        <!-- MAP AREA -->
+
+        <div class="map-area">
+
+            <div class="map-title">
+                <span>🇮🇳</span>
+                <div>
+                    <h3>India Agriculture Map</h3>
+                    <p>Interactive State Explorer</p>
+                </div>
+            </div>
+
+            <div class="india-visual">
+
+                <svg viewBox="0 0 440 490"
+                     class="india-shape"
+                     xmlns="http://www.w3.org/2000/svg">
+
+                    <defs>
+                        <linearGradient id="indiaGradient"
+                        x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#8edb86"/>
+                            <stop offset="100%" stop-color="#287b43"/>
+                        </linearGradient>
+                    </defs>
+
+                    <path d="
+                    M115 25
+                    L160 35 190 25 215 45
+                    250 38 275 58 310 48
+                    335 70 365 80 355 105
+                    385 125 365 155 380 180
+                    350 205 365 230 340 250
+                    325 285 300 305 285 345
+                    265 380 245 420 225 465
+                    205 435 190 390 170 350
+                    155 320 130 295 110 265
+                    85 245 75 210 50 190
+                    65 160 45 135 65 110
+                    80 80 75 55 Z"
+                    fill="url(#indiaGradient)"
+                    stroke="#d8f5d5"
+                    stroke-width="4"
+                    stroke-linejoin="round"/>
+
+                    <!-- STATE MARKERS -->
+
+                    <g class="map-markers">
+
+                        <circle cx="180" cy="115" r="10"
+                        class="map-dot" data-state="punjab"/>
+
+                        <circle cx="205" cy="150" r="10"
+                        class="map-dot" data-state="up"/>
+
+                        <circle cx="120" cy="180" r="10"
+                        class="map-dot" data-state="rajasthan"/>
+
+                        <circle cx="235" cy="110" r="10"
+                        class="map-dot" data-state="haryana"/>
+
+                        <circle cx="160" cy="265" r="10"
+                        class="map-dot" data-state="mp"/>
+
+                        <circle cx="105" cy="320" r="10"
+                        class="map-dot" data-state="maharashtra"/>
+
+                        <circle cx="255" cy="285" r="10"
+                        class="map-dot" data-state="bihar"/>
+
+                        <circle cx="270" cy="365" r="10"
+                        class="map-dot" data-state="karnataka"/>
+
+                    </g>
+
+                </svg>
+
+                <div class="map-note">
+                    <span class="map-pulse"></span>
+                    Select a green location
+                </div>
+
+            </div>
+
+            <p class="map-disclaimer">
+                Simplified illustrative map – not to scale.
+                Markers indicate approximate state locations.
+            </p>
+
+        </div>
+
+        <!-- STATE INFORMATION -->
+
+        <div class="state-information" id="stateInformation">
+
+            <div class="state-welcome">
+
+                <div class="state-icon">🌾</div>
+
+                <span>DISCOVER INDIAN AGRICULTURE</span>
+
+                <h2>Explore State Crops</h2>
+
+                <p>
+                    Click on any state marker to discover
+                    its major crops and agricultural identity.
+                </p>
+
+                <div class="state-stats">
+                    <div>
+                        <h3>08</h3>
+                        <p>States</p>
+                    </div>
+
+                    <div>
+                        <h3>24+</h3>
+                        <p>Crop Examples</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- STATE BUTTONS -->
+
+    <div class="state-list">
+
+        <h3>Explore Popular States</h3>
+
+        <div class="state-buttons">
+
+            <button class="state-btn" data-state="up">UP</button>
+            <button class="state-btn" data-state="punjab">Punjab</button>
+            <button class="state-btn" data-state="haryana">Haryana</button>
+            <button class="state-btn" data-state="rajasthan">Rajasthan</button>
+            <button class="state-btn" data-state="mp">MP</button>
+            <button class="state-btn" data-state="maharashtra">Maharashtra</button>
+            <button class="state-btn" data-state="bihar">Bihar</button>
+            <button class="state-btn" data-state="karnataka">Karnataka</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- 3D FARM SCENE START -->
+<section class="farm-world" id="farm-world">
+
+    <div class="farm-heading">
+        <span class="farm-tag">🌱 EXPLORE OUR FARM</span>
+        <h2>Welcome to <span>KisanRit Farm</span></h2>
+        <p>Discover the beauty of smart and modern farming.</p>
+    </div>
+
+    <div class="farm-scene">
+
+        <!-- Sky -->
+        <div class="farm-sky"></div>
+
+        <!-- Sun -->
+        <div class="farm-sun"></div>
+
+        <!-- Clouds -->
+        <div class="farm-cloud cloud-one">☁️</div>
+        <div class="farm-cloud cloud-two">☁️</div>
+        <div class="farm-cloud cloud-three">☁️</div>
+
+        <!-- Birds -->
+        <div class="farm-bird bird-one">🕊️</div>
+        <div class="farm-bird bird-two">🕊️</div>
+
+        <!-- Mountains -->
+        <div class="farm-mountain mountain-one"></div>
+        <div class="farm-mountain mountain-two"></div>
+
+        <!-- Farmland -->
+        <div class="farm-hills"></div>
+
+        <!-- House -->
+<div class="farm-house" data-farm="house">
+                <div class="house-roof"></div>
+            <div class="house-body">
+                <div class="house-window"></div>
+                <div class="house-door"></div>
+            </div>
+        </div>
+
+        <!-- Windmill -->
+        <div class="farm-windmill" data-farm="windmill">
+            <div class="windmill-top">✳</div>
+            <div class="windmill-pole"></div>
+        </div>
+
+        <!-- Trees -->
+         <div class="farm-tree tree-one" data-farm="tree"></div>
+        <div class="farm-tree tree-one">🌳</div>
+        <div class="farm-tree tree-two">🌴</div>
+        <div class="farm-tree tree-three">🌳</div>
+
+        <!-- Crop Fields -->
+        <div class="crop-field field-one" data-farm="crops">
+            <span>🌾</span><span>🌾</span><span>🌾</span>
+            <span>🌾</span><span>🌾</span><span>🌾</span>
+        </div>
+
+        <div class="crop-field field-two">
+            <span>🌱</span><span>🌱</span><span>🌱</span>
+            <span>🌱</span><span>🌱</span><span>🌱</span>
+        </div>
+
+        <!-- Tractor -->
+        <div class="farm-tractor" id="farmTractor" data-farm="tractor">
+            <div class="tractor-body">🚜</div>
+        </div>
+
+        <!-- Farm label -->
+        <div class="farm-label">
+            <span>🌾</span>
+            <div>
+                <strong>Smart Farming</strong>
+                <small>Growing a better future</small>
+            </div>
+        </div>
+
+<!-- Interactive Farm Information -->
+<div class="farm-info-box" id="farmInfoBox">
+    <button type="button" id="closeFarmInfo" class="farm-info-close">×</button>
+    <span id="farmInfoIcon">🌱</span>
+    <div>
+        <h3 id="farmInfoTitle">Welcome to KisanRit</h3>
+        <p id="farmInfoText">Click any farm element to explore it.</p>
+    </div>
+</div>
+
+<!-- Weather Animation Effects -->
+<div class="farm-rain" id="farmRain"></div>
+<div class="farm-stars" id="farmStars"></div>
+<div class="farm-lightning" id="farmLightning"></div>
+
+        <!-- Ground -->
+        <div class="farm-ground"></div>
+
+    </div>
+
+    <div class="farm-controls">
+        <div class="farm-status">
+            <span class="status-dot"></span>
+            Farm is growing beautifully
+        </div>
+
+        <button id="farmToggle" class="farm-button">
+            <span id="farmButtonIcon">⏸</span>
+            Pause Animation
+        </button>
+    </div>
+
+</section>
+<!-- 3D FARM SCENE END -->
+
+<!-- FARM WEATHER CONTROLS -->
+<div class="farm-weather-panel">
+
+    <div class="weather-heading">
+        <span>🌤️ FARM WEATHER</span>
+        <h2>Change Your Farm Weather</h2>
+        <p>Choose a weather condition and watch your farm transform.</p>
+    </div>
+
+    <div class="weather-options">
+
+        <button class="weather-btn active" data-weather="sunny">
+            ☀️ Sunny
+        </button>
+
+        <button class="weather-btn" data-weather="cloudy">
+            ☁️ Cloudy
+        </button>
+
+        <button class="weather-btn" data-weather="rainy">
+            🌧️ Rainy
+        </button>
+
+        <button class="weather-btn" data-weather="night">
+            🌙 Night
+        </button>
+
+    </div>
+
+    <div class="weather-message" id="weatherMessage">
+        ☀️ Perfect sunny weather for your farm!
+    </div>
+
+</div>
+
+<!-- CROP GROWTH JOURNEY -->
+<section class="growth-section" id="growth-journey">
+
+    <div class="growth-heading">
+        <span>🌱 SMART AGRICULTURE</span>
+        <h2>Crop Growth <strong>Journey</strong></h2>
+        <p>Watch how a tiny seed transforms into a healthy crop.</p>
+    </div>
+
+    <div class="growth-card">
+
+        <div class="growth-top">
+            <div>
+                <span class="growth-label">CROP DEVELOPMENT</span>
+                <h3>Wheat Growth Cycle</h3>
+            </div>
+            <div class="growth-badge">🌾 Wheat</div>
+        </div>
+
+        <!-- Animated plant -->
+        <div class="growth-visual" id="growthVisual">
+
+            <div class="growth-sun">☀️</div>
+            <div class="growth-cloud">☁️</div>
+
+            <div class="growth-stage" id="growthPlant">
+                <div class="plant-stem"></div>
+                <div class="plant-leaf leaf-left"></div>
+                <div class="plant-leaf leaf-right"></div>
+                <div class="plant-head">🌾</div>
+                <div class="plant-seed">●</div>
+            </div>
+
+            <div class="growth-ground">
+                <div class="ground-line"></div>
+            </div>
+
+        </div>
+
+        <!-- Stage information -->
+        <div class="growth-information">
+            <div>
+                <span id="growthNumber">STAGE 1 / 5</span>
+                <h3 id="growthTitle">Seed Stage</h3>
+                <p id="growthDescription">
+                    A healthy seed is selected and planted in prepared soil.
+                </p>
+            </div>
+
+            <div class="growth-day">
+                <span>Approx. Day</span>
+                <strong id="growthDay">Day 1</strong>
+            </div>
+        </div>
+
+        <!-- Progress -->
+        <div class="growth-progress">
+            <div class="growth-progress-fill" id="growthProgress"></div>
+        </div>
+
+        <!-- Slider -->
+        <div class="growth-slider-area">
+            <div class="growth-stage-labels">
+                <span>Seed</span>
+                <span>Sprout</span>
+                <span>Plant</span>
+                <span>Flowering</span>
+                <span>Harvest</span>
+            </div>
+
+            <input
+                type="range"
+                min="0"
+                max="4"
+                value="0"
+                step="1"
+                id="growthSlider"
+                class="growth-slider"
+            >
+        </div>
+
+        <div class="growth-buttons">
+            <button id="growthPrevious">← Previous</button>
+            <button id="growthNext">Next Stage →</button>
+        </div>
+
+    </div>
+
+    <p class="growth-note">
+        * Growth days and stages are illustrative examples.
+        Actual crop duration depends on variety, season and farming conditions.
+    </p>
+
+</section>
+<!-- CROP GROWTH JOURNEY END -->
+
+<!-- KISANRIT FARMING MARKETPLACE -->
+
+<section class="market-section" id="marketplace">
+
+    <div class="market-heading">
+        <span>🛒 KISANRIT MARKETPLACE</span>
+        <h2>Everything Your <strong>Farm Needs</strong></h2>
+        <p>Find quality farming products at one place.</p>
+    </div>
+
+    <!-- Search -->
+    <div class="market-search">
+        <input type="text" id="productSearch"
+            placeholder="Search seeds, fertilizers, tools...">
+        <button id="searchProduct">🔍 Search</button>
+    </div>
+
+    <!-- Categories -->
+    <div class="market-categories">
+
+        <button class="market-filter active" data-category="all">All Products</button>
+        <button class="market-filter" data-category="seeds">🌱 Seeds</button>
+        <button class="market-filter" data-category="fertilizers">🧪 Fertilizers</button>
+        <button class="market-filter" data-category="pesticides">🛡️ Pesticides</button>
+        <button class="market-filter" data-category="tools">🚜 Tools</button>
+
+    </div>
+
+    <!-- Product Cards -->
+    <div class="market-grid" id="marketGrid">
+
+        <div class="market-card" data-category="seeds" data-name="wheat seeds">
+            <div class="market-image">🌾</div>
+            <span class="market-tag">Popular</span>
+            <div class="market-details">
+                <small>SEEDS</small>
+                <h3>Wheat Seeds</h3>
+                <p>Quality wheat seed sample product.</p>
+                <div class="market-bottom">
+                    <strong>₹450</strong>
+                    <button class="add-cart" data-name="Wheat Seeds" data-price="450">+ Add</button>
+                </div>
+                <button class="wishlist-btn">♡ Add to Wishlist</button>
+            </div>
+        </div>
+
+        <div class="market-card" data-category="seeds" data-name="rice seeds">
+            <div class="market-image">🌾</div>
+            <span class="market-tag">New</span>
+            <div class="market-details">
+                <small>SEEDS</small>
+                <h3>Rice Seeds</h3>
+                <p>Rice seed sample product.</p>
+                <div class="market-bottom">
+                    <strong>₹350</strong>
+                    <button class="add-cart" data-name="Rice Seeds" data-price="350">+ Add</button>
+                </div>
+                <button class="wishlist-btn">♡ Add to Wishlist</button>
+            </div>
+        </div>
+
+        <div class="market-card" data-category="fertilizers" data-name="organic fertilizer">
+            <div class="market-image">🌿</div>
+            <span class="market-tag">Organic</span>
+            <div class="market-details">
+                <small>FERTILIZERS</small>
+                <h3>Organic Fertilizer</h3>
+                <p>Organic fertilizer sample product.</p>
+                <div class="market-bottom">
+                    <strong>₹550</strong>
+                    <button class="add-cart" data-name="Organic Fertilizer" data-price="550">+ Add</button>
+                </div>
+                <button class="wishlist-btn">♡ Add to Wishlist</button>
+            </div>
+        </div>
+
+        <div class="market-card" data-category="fertilizers" data-name="compost manure">
+            <div class="market-image">🪴</div>
+            <span class="market-tag">Farm Care</span>
+            <div class="market-details">
+                <small>FERTILIZERS</small>
+                <h3>Compost Manure</h3>
+                <p>Compost sample product.</p>
+                <div class="market-bottom">
+                    <strong>₹250</strong>
+                    <button class="add-cart" data-name="Compost Manure" data-price="250">+ Add</button>
+                </div>
+                <button class="wishlist-btn">♡ Add to Wishlist</button>
+            </div>
+        </div>
+
+        <div class="market-card" data-category="pesticides" data-name="neem protection">
+            <div class="market-image">🛡️</div>
+            <span class="market-tag">Protection</span>
+            <div class="market-details">
+                <small>PESTICIDES</small>
+                <h3>Neem Protection</h3>
+                <p>Neem-based product sample.</p>
+                <div class="market-bottom">
+                    <strong>₹180</strong>
+                    <button class="add-cart" data-name="Neem Protection" data-price="180">+ Add</button>
+                </div>
+                <button class="wishlist-btn">♡ Add to Wishlist</button>
+            </div>
+        </div>
+
+        <div class="market-card" data-category="tools" data-name="garden sprayer">
+            <div class="market-image">🚿</div>
+            <span class="market-tag">Useful Tool</span>
+            <div class="market-details">
+                <small>TOOLS</small>
+                <h3>Garden Sprayer</h3>
+                <p>Sprayer sample product.</p>
+                <div class="market-bottom">
+                    <strong>₹650</strong>
+                    <button class="add-cart" data-name="Garden Sprayer" data-price="650">+ Add</button>
+                </div>
+                <button class="wishlist-btn">♡ Add to Wishlist</button>
+            </div>
+        </div>
+
+    </div>
+
+    <p id="noProducts" class="no-products" hidden>
+        No products found. Try another search.
+    </p>
+
+    <!-- Cart -->
+    <div class="market-cart" id="marketCart">
+        <div>
+            <span>🛒 YOUR CART</span>
+            <h3><span id="cartCount">0</span> Items</h3>
+        </div>
+
+        <div class="cart-total">
+            <small>Total Amount</small>
+            <strong id="cartTotal">₹0</strong>
+        </div>
+
+        <button id="clearCart">Clear Cart</button>
+    </div>
+
+    <p class="market-note">
+        * All products and prices are illustrative demo data, not live offers.
+    </p>
+
+</section>
+<!-- MARKETPLACE END -->
+
+
+<section class="about section" id="about">
+    <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9">
+    </div>
+
+    <div class="about-content">
+        <h2>About KisanRit</h2>
+        <p>
+            KisanRit is a smart agricultural information platform
+            designed to help farmers understand modern farming.
+        </p>
+        <p>
+            Our aim is to provide useful information about crops,
+            fertilizers, pesticides and agricultural technology
+            in one simple platform.
+        </p>
+        <a href="#contact" class="btn">Contact Us</a>
+    </div>
+</section>
+
+
+<section class="join-section">
+    <h2>Join Our KisanRit Community</h2>
+    <p>Stay connected and explore smart farming information.</p>
+    <a href="#contact" class="btn">Join Us Now</a>
+</section>
+
+
+<section class="ai-section" id="weather">
+    <div class="ai-content">
+        <h2>🤖 Crop AI - Smart Farming Assistant</h2>
+        <p>Choose a crop to see a sample farming information result.</p>
+
+        <select id="cropSelect">
+            <option value="">Select Your Crop</option>
+            <option value="Wheat">Wheat</option>
+            <option value="Rice">Rice</option>
+            <option value="Maize">Maize</option>
+        </select>
+
+        <button class="btn" onclick="getCropAdvice()">Get Information</button>
+
+        <div id="aiResult"></div>
+        <p class="note">Demo feature: This is sample information, not a real AI diagnosis or personalized farming recommendation.</p>
+    </div>
+</section>
+
+<section class="section faq-section">
+    <div class="section-title">
+        <h2>❓ Frequently Asked Questions</h2>
+        <p>Some common questions about agriculture.</p>
+    </div>
+
+    <div class="faq-container">
+
+        <div class="faq-item">
+            <button class="faq-question">What is KisanRit? <span>+</span></button>
+            <div class="faq-answer">
+                KisanRit is an agricultural information platform for farmers.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">What information is available? <span>+</span></button>
+            <div class="faq-answer">
+                You can explore crops, fertilizers, pesticides and farming information.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">How can I contact KisanRit? <span>+</span></button>
+            <div class="faq-answer">
+                You can send your message through our contact form.
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="section contact-section" id="contact">
+    <div class="section-title">
+        <h2>📩 Get In Touch</h2>
+        <p>Have a question? Send us a message.</p>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <input type="text" id="subject" placeholder="Subject" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <div class="footer-content">
+        <div>
+            <h2>🌱 KisanRit</h2>
+            <p>Smart Farming for a Better Future.</p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#crops">Crops</a>
+            <a href="#about">About</a>
+        </div>
+
+        <div>
+            <h3>Contact</h3>
+            <p>Email: info@kisanrit.com</p>
+            <p>India</p>
+        </div>
+    </div>
+
+    <div class="copyright">
+        © 2026 KisanRit. All Rights Reserved.
+    </div>
+</footer>
+
+<div class="popup" id="infoPopup">
+    <div class="popup-box">
+        <button class="close-btn" onclick="closePopup()">×</button>
+        <h2 id="popupTitle"></h2>
+        <p id="popupText"></p>
+        <button class="btn" onclick="closePopup()">Close</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
